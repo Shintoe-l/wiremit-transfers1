@@ -1,0 +1,5 @@
+/* Component-specific styles (most live in global styles.css) */
+h2 {
+  margin-top: 0;
+  font-size: 1.15rem;
+}

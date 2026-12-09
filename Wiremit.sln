@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{19E6C96B-BA46-4B1D-ABE8-B4A99DE20A65}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wiremit.Api", "src\Wiremit.Api\Wiremit.Api.csproj", "{FF628562-CAE7-4506-B82A-5EF0187C4F9F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{5E5378DF-DBAA-443F-B081-6F36B5169B7E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wiremit.Api.Tests", "tests\Wiremit.Api.Tests\Wiremit.Api.Tests.csproj", "{8F1E2836-B9FA-487B-BB78-B52A0DC7FB33}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FF628562-CAE7-4506-B82A-5EF0187C4F9F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF628562-CAE7-4506-B82A-5EF0187C4F9F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF628562-CAE7-4506-B82A-5EF0187C4F9F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF628562-CAE7-4506-B82A-5EF0187C4F9F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F1E2836-B9FA-487B-BB78-B52A0DC7FB33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F1E2836-B9FA-487B-BB78-B52A0DC7FB33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F1E2836-B9FA-487B-BB78-B52A0DC7FB33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F1E2836-B9FA-487B-BB78-B52A0DC7FB33}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FF628562-CAE7-4506-B82A-5EF0187C4F9F} = {19E6C96B-BA46-4B1D-ABE8-B4A99DE20A65}
+		{8F1E2836-B9FA-487B-BB78-B52A0DC7FB33} = {5E5378DF-DBAA-443F-B081-6F36B5169B7E}
+	EndGlobalSection
+EndGlobal

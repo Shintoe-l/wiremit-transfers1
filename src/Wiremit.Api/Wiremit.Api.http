@@ -1,0 +1,6 @@
+@Wiremit.Api_HostAddress = http://localhost:5211
+
+GET {{Wiremit.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

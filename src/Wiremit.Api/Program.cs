@@ -9,8 +9,11 @@ var builder = WebApplication.CreateBuilder(args);
 
 // ----- Configuration -----
 // Prefer ConnectionStrings__Default, fall back to individual POSTGRES_* env vars.
-var connectionString = builder.Configuration.GetConnectionString("Default")
-    ?? BuildConnectionStringFromEnv();
+var configuredConnectionString = builder.Configuration.GetConnectionString("Default");
+
+var connectionString = !string.IsNullOrWhiteSpace(configuredConnectionString)
+    ? configuredConnectionString
+    : BuildConnectionStringFromEnv();
 
 builder.Services.AddNpgsqlDataSource(connectionString);
 builder.Services.AddScoped<TransferRepository>();
